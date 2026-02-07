@@ -1,0 +1,53 @@
+{
+  "title": "Experience",
+  "subtitle": "Work, Internship and Volunteership",
+  "description": "I have worked with various companies and startups, gaining experience in full-stack development, software engineering, and team leadership.",
+  "header_image_path": "experience.svg",
+  "sections": [
+    {
+      "title": "Work",
+      "experiences": [
+        {
+          "title": "Software Engineer",
+          "company": "Alx_Africa",
+          "company_url": "https://www.alxafrica.com/",
+          "logo_path": "alx.png",
+          "duration": "Present",
+          "location": "Remote",
+          "description": "Working as a Software Engineer, contributing to impactful projects and solutions using modern full-stack technologies.",
+          "color": "#D83B01"
+        },
+        {
+          "title": "Team Lead Software Engineer",
+          "company": "HouseHunt Startup",
+          "company_url": "",
+          "logo_path": "househunt.png",
+          "duration": "2023",
+          "location": "Nigeria",
+          "description": "Led the full-stack development team in building innovative real estate solutions. Architected the platform and managed the development lifecycle.",
+          "color": "#9b1578"
+        },
+        {
+          "title": "Software Engineering Intern",
+          "company": "Codsoft",
+          "company_url": "https://www.codsoft.in/",
+          "logo_path": "codsoft.png",
+          "duration": "Internship",
+          "location": "Remote",
+          "description": "Gained hands-on experience in software development, working on web applications and collaborating with senior developers.",
+          "color": "#fc1f20"
+        },
+        {
+          "title": "IT Specialist",
+          "company": "Chemical and Allied Product PLC",
+          "company_url": "https://capplc.com/",
+          "logo_path": "cap.png",
+          "duration": "Past",
+          "location": "Lagos, Nigeria",
+          "description": "Managed IT infrastructure, provided technical support, and ensured system reliability for the organization.",
+          "color": "#ff9102"
+        }
+      ]
+    }
+  ]
+}

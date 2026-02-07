@@ -1,0 +1,109 @@
+{
+  "data": [
+    {
+      "id": "project-1",
+      "name": "Fleet Management System",
+      "url": "https://github.com/Israelshecktar",
+      "description": "A comprehensive logistics platform for tracking vehicle fleets, managing maintenance schedules, and optimizing route planning. Built with NestJS and React for real-time telemetry.",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "languages": [
+        {
+          "name": "NestJS",
+          "iconifyClass": "logos-nestjs"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "logos-react"
+        },
+        {
+          "name": "PostgreSQL",
+          "iconifyClass": "logos-postgresql"
+        }
+      ]
+    },
+    {
+      "id": "project-2",
+      "name": "Artiza - Artisan Marketplace",
+      "url": "https://github.com/Israelshecktar",
+      "description": "Multi-vendor e-commerce platform connecting local artisans with global buyers. Features include secure payments, inventory management, and vendor analytics.",
+      "createdAt": "2023-10-15T00:00:00Z",
+      "languages": [
+        {
+          "name": "Django",
+          "iconifyClass": "logos-django-icon"
+        },
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "Redis",
+          "iconifyClass": "logos-redis"
+        }
+      ]
+    },
+    {
+      "id": "project-3",
+      "name": "Messaging & Payment Hub",
+      "url": "https://github.com/Israelshecktar",
+      "description": "A unified messaging marketplace integrated with multiple payment gateways. Facilitates secure transactions and communication between service providers and clients.",
+      "createdAt": "2023-08-01T00:00:00Z",
+      "languages": [
+        {
+          "name": "NodeJS",
+          "iconifyClass": "logos-nodejs-icon"
+        },
+        {
+          "name": "WebSockets",
+          "iconifyClass": "simple-icons:awslambda"
+        },
+        {
+          "name": "Stripe",
+          "iconifyClass": "logos-stripe"
+        }
+      ]
+    },
+    {
+      "id": "project-4",
+      "name": "AI Customer Support Bot",
+      "url": "https://github.com/Israelshecktar",
+      "description": "Intelligent chatbot application leveraging NLP to automate customer support inquiries, reduce response times, and integrate seamlessly with existing CRM systems.",
+      "createdAt": "2023-06-20T00:00:00Z",
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos-python"
+        },
+        {
+          "name": "TensorFlow",
+          "iconifyClass": "logos-tensorflow"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "simple-icons:fastapi"
+        }
+      ]
+    },
+    {
+      "id": "project-5",
+      "name": "Corporate Client Portals",
+      "url": "https://github.com/Israelshecktar",
+      "description": "Designed and deployed responsive corporate websites for high-profile clients, featuring custom CMS integration, SEO optimization, and high-performance loading speeds.",
+      "createdAt": "2023-04-10T00:00:00Z",
+      "languages": [
+        {
+          "name": "React",
+          "iconifyClass": "logos-react"
+        },
+        {
+          "name": "GraphQL",
+          "iconifyClass": "logos-graphql"
+        },
+        {
+          "name": "AWS",
+          "iconifyClass": "logos-aws"
+        }
+      ]
+    }
+  ]
+}
